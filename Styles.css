@@ -1,0 +1,27 @@
+/* :root{
+    color-scheme: dark;
+} */
+h1{
+    color: red;
+    font-size: 80px;
+}
+
+h2{
+    color: tomato;
+}
+a{
+    color: black;
+}
+.miClase{
+    font-size: 50px;
+}
+#idSaludo{
+    font-size: 35px;
+}
+[type="password"]{
+    border-radius: 20px;
+    color: yellow;
+}
+[placeholder]{
+    border: 10px double pink;
+}

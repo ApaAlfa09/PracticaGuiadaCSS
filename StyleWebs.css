@@ -1,0 +1,64 @@
+a{
+    text-transform: uppercase;
+}
+
+footer a{
+    text-transform: lowercase;
+}
+
+a.test{
+    text-decoration-color: rgb(60,220,30);
+    background-color: dimgrey;
+}
+
+body{
+    background-color: aqua;
+}
+
+h1{
+    color: blueviolet;
+    background-color: darkred;
+    font-family: "Savate", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200px;
+    font-style: normal;
+}
+
+h2{
+    display: block;
+    color: #FAF8F1;
+    background-color: #C58940;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.caja {
+    width: 200px;
+    height: 150px;
+    background-color: burlywood;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.note{
+    color: red;
+    font-size: 20px;
+}
+
+#id-selector-demo{
+    color: green;
+}
+
+li[value="4"]{
+    color: violet;
+}
+
+*{
+    text-align: center;
+}
+
+/* div.test{
+    display: flex;
+    justify-content: flex-start;
+} */
